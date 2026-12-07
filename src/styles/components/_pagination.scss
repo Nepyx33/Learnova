@@ -38,7 +38,9 @@
     }
 
     &--disabled,
-    &--disabled:hover {
+    &--disabled:hover,
+    &:disabled,
+    &:disabled:hover {
       color: c("subtle");
       background-color: c("bg");
       border-color: c("border");
@@ -48,5 +50,10 @@
 
   &__ellipsis {
     color: c("subtle");
+  }
+
+  &__status {
+    padding-inline: space(3);
+    @include text("small-m");
   }
 }

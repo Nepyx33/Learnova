@@ -1,0 +1,44 @@
+@use "../abstracts" as *;
+
+.toasts {
+  position: fixed;
+  right: space(4);
+  bottom: space(4);
+  left: space(4);
+  z-index: 300;
+  display: grid;
+  justify-items: end;
+  gap: space(2);
+  pointer-events: none;
+
+  @include respond("md") {
+    left: auto;
+    width: rem(380);
+  }
+}
+
+.toast {
+  max-width: 100%;
+  padding: space(3) space(4);
+  @include text("small-m");
+  color: c("surface");
+  background-color: c("ink");
+  border-radius: radius("md");
+  box-shadow: shadow("pop");
+  pointer-events: auto;
+  @include animate(appear, $duration-base);
+  @include transition(opacity, transform);
+
+  &--success {
+    background-color: c("success");
+  }
+
+  &--error {
+    background-color: c("error");
+  }
+
+  &--leaving {
+    opacity: 0;
+    transform: translateY(rem(8));
+  }
+}

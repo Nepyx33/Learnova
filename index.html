@@ -3,7 +3,7 @@
 <head>
 <%- include('src/partials/head', { title: 'Learn in-demand IT skills', description: 'Learnova is a catalog of project-based online IT courses: web development, data science, DevOps, mobile and design.' }) %>
 </head>
-<body class="page page--home">
+<body class="page page--home" data-page="home">
 <%- include('src/partials/header', { active: 'home' }) %>
 
   <main class="main" id="main">
@@ -61,15 +61,8 @@
           <p class="section__subtitle" data-i18n="home.categories.subtitle">Pick a direction and start with a beginner-friendly course.</p>
           <a class="section__link" href="./courses.html" data-i18n="home.categories.all">All categories</a>
         </header>
-        <ul class="categories__list">
-<% site.categories.forEach(function (cat) { -%>
-          <li class="categories__item">
-            <a class="category-card" href="./courses.html?category=<%= cat.slug %>">
-              <span class="category-card__name"><%= cat.name %></span>
-              <span class="category-card__count"><%= cat.count %> courses</span>
-            </a>
-          </li>
-<% }); -%>
+        <ul class="categories__list" data-categories aria-busy="true">
+          <li class="categories__item"><span class="category-card category-card--skeleton skeleton" aria-hidden="true"></span></li>
         </ul>
       </div>
     </section>
@@ -83,20 +76,12 @@
           <a class="section__link" href="./courses.html" data-i18n="home.popular.all">View all courses</a>
         </header>
 
-        <div class="popular__filters" role="group" aria-label="Filter popular courses by category" data-i18n-aria-label="home.popular.filterLabel">
-          <button class="chip chip--active" type="button" aria-pressed="true" data-filter="all">All</button>
-<% site.categories.filter(function (c) { return c.slug !== 'mobile'; }).forEach(function (cat) { -%>
-          <button class="chip" type="button" aria-pressed="false" data-filter="<%= cat.slug %>"><%= cat.name %></button>
-<% }); -%>
+        <div class="popular__filters" role="group" aria-label="Filter popular courses by category" data-i18n-aria-label="home.popular.filterLabel" data-popular-filters>
+          <button class="chip chip--active" type="button" aria-pressed="true" data-filter="">All</button>
         </div>
 
-        <ul class="popular__list course-grid">
-<% [0, 2, 3, 5].forEach(function (i) { -%>
-          <li class="course-grid__item">
-<%- include('src/partials/course-card', { c: site.courses[i], idSuffix: 'popular' }) %>
-          </li>
-<% }); -%>
-        </ul>
+        <ul class="popular__list course-grid" data-popular-list aria-live="polite"></ul>
+        <noscript><p class="state state--empty">Turn on JavaScript to see the courses.</p></noscript>
       </div>
     </section>
 

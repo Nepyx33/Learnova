@@ -53,10 +53,18 @@
     box-shadow: shadow("card");
     @include transition(color, background-color);
 
-    &:hover,
-    &[aria-pressed="true"] {
+    &:hover {
       color: c("primary");
       background-color: c("primary-soft");
+    }
+
+    &[aria-pressed="true"] {
+      color: c("surface");
+      background-color: c("primary");
+
+      path {
+        fill: currentColor;
+      }
     }
   }
 
@@ -143,6 +151,31 @@
     margin-top: auto;
     padding-top: space(3);
     border-top: 1px solid c("border");
+  }
+
+  &__quick {
+    position: relative;
+    z-index: 1; // above the full-card link
+    @include text("small-b");
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &--skeleton {
+    pointer-events: none;
+
+    &:hover {
+      transform: none;
+      box-shadow: shadow("card");
+      border-color: c("border");
+    }
+
+    .course-card__body {
+      gap: space(3);
+    }
   }
 
   &__lessons {

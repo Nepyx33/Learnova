@@ -85,7 +85,6 @@ const en = {
   },
   "courses": {
     "title": "All courses",
-    "subtitle": "180 courses in 6 categories",
     "filters": {
       "show": "Filters",
       "title": "Filters",
@@ -95,10 +94,7 @@ const en = {
       "price": "Price",
       "rating": "Rating",
       "duration": "Duration",
-      "apply": "Apply filters"
-    },
-    "results": {
-      "found": "courses found"
+      "apply": "Show results"
     },
     "sort": {
       "label": "Sort by",
@@ -109,44 +105,6 @@ const en = {
       "priceDesc": "Price: high to low"
     },
     "activeFilters": "Active filters"
-  },
-  "pagination": {
-    "prev": "Previous",
-    "next": "Next"
-  },
-  "course": {
-    "purchase": {
-      "title": "Enroll in this course",
-      "enroll": "Enroll now",
-      "wishlist": "Add to wishlist",
-      "guarantee": "30-day money-back guarantee",
-      "includes": "This course includes"
-    },
-    "learn": {
-      "title": "What you’ll learn"
-    },
-    "curriculum": {
-      "title": "Course curriculum"
-    },
-    "instructor": {
-      "title": "Your instructor"
-    },
-    "reviews": {
-      "title": "Student reviews",
-      "all": "Show all reviews"
-    },
-    "aside": {
-      "label": "More about this course"
-    },
-    "skills": {
-      "title": "Skills you’ll gain"
-    },
-    "requirements": {
-      "title": "Requirements"
-    },
-    "related": {
-      "title": "Students also bought"
-    }
   },
   "enroll": {
     "title": "Enroll in the course",
@@ -171,6 +129,7 @@ const en = {
       "phone": "Phone (optional)",
       "startDate": "Start date",
       "level": "Your level",
+      "hours": "Hours per week",
       "goal": "What do you want to achieve? (optional)",
       "newsletter": "Send me learning tips and course updates"
     },

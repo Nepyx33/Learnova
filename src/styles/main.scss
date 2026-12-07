@@ -40,6 +40,9 @@
 @use "components/module";
 @use "components/review";
 @use "components/aside-card";
+@use "components/state";
+@use "components/toast";
+@use "components/dialog";
 
 // 7. Pages
 @use "pages/home";

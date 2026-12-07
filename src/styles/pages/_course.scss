@@ -146,6 +146,23 @@
     width: 100%;
   }
 
+  &__wishlist-on {
+    display: none;
+  }
+
+  &__wishlist[aria-pressed="true"] {
+    color: c("success");
+    border-color: c("success");
+
+    .purchase__wishlist-off {
+      display: none;
+    }
+
+    .purchase__wishlist-on {
+      display: inline;
+    }
+  }
+
   &__guarantee {
     @include text("caption");
     color: c("muted");
@@ -301,12 +318,13 @@
     }
   }
 
-  &__picture {
+  &__avatar {
     grid-row: 1 / span 2;
-  }
-
-  &__img {
-    width: 100%;
+    @include flex-center;
+    aspect-ratio: 1;
+    @include text("h3");
+    color: c("ink");
+    background: linear-gradient(135deg, c("accent"), #f97316);
     border-radius: radius("full");
   }
 
@@ -387,4 +405,8 @@
   .course-card {
     box-shadow: none;
   }
+}
+
+.course-root {
+  min-height: 60vh;
 }

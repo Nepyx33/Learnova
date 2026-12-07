@@ -43,13 +43,16 @@ Common query params:
 - Examples:
   - `/topic4/cases?industry=FinTech&_sort=rating&_order=desc`
 
-## Topic 5 – Online IT Courses
-- `GET /topic5/courses` • `GET /topic5/courses/:id`
-- `GET /topic5/instructors` • `GET /topic5/categories`
-- `GET/POST /topic5/reviews` • `GET/POST /topic5/enrollments`
+## Topic 5 – Online IT Courses (Learnova)
+One rewrite rule keeps query strings: `"/topic5/*": "/t5_$1"`.
+- `GET /topic5/courses` • `GET /topic5/courses/:id` • `PATCH /topic5/courses/:id` (`{ "saved": true }`)
+- `GET /topic5/categories` • `GET /topic5/instructors` • `GET /topic5/instructors/:id`
+- `GET /topic5/reviews?courseId=:id` • `PATCH /topic5/reviews/:id` (`{ "helpful": 13 }`)
+- `POST /topic5/enrollments`
 - Examples:
-  - `/topic5/courses?_sort=rating&_order=desc&categoryId=1&q=JS`
-  - `/topic5/courses/:id/reviews`
+  - `/topic5/courses?_page=1&_limit=9&_sort=students&_order=desc`
+  - `/topic5/courses?category=frontend&category=backend&level=Beginner&price_gte=1&rating_gte=4.5`
+  - `/topic5/courses?hours_gte=10&hours_lte=25&q=python`
 
 ## Topic 6 – AI News Aggregator
 - `GET /topic6/articles` • `GET /topic6/articles/:id`

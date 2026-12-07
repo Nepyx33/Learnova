@@ -228,3 +228,56 @@
     padding-inline: space(4);
   }
 }
+
+.enroll-success {
+  @include surface("xl", 8);
+  display: grid;
+  gap: space(3);
+  border-color: c("success");
+  @include animate(appear);
+
+  &:focus-visible {
+    outline-offset: 4px;
+  }
+
+  &__title {
+    @include text("h2");
+    color: c("success");
+  }
+
+  &__text {
+    color: c("muted");
+  }
+
+  &__actions {
+    @include flex(row, center, flex-start, 3, wrap);
+    margin-top: space(3);
+  }
+}
+
+.summary__thumb {
+  grid-row: 1 / span 2;
+  width: rem(88);
+  height: rem(60);
+  border-radius: radius("md");
+}
+
+.promo {
+  &__help {
+    grid-column: 1 / -1;
+    @include text("caption");
+    color: c("muted");
+
+    &--success {
+      color: c("success");
+    }
+
+    &--error {
+      color: c("error");
+    }
+  }
+
+  &__input[aria-invalid="true"] {
+    border-color: c("error");
+  }
+}

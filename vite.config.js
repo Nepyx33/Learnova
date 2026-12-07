@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 import { resolve } from "node:path";
+import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import ejs from "ejs";
 import { site } from "./src/data/site.js";
@@ -35,10 +36,30 @@ function ejsPages() {
   };
 }
 
+/**
+ * Publishes api/db.json as data/db.json: the live preview (GitHub Pages) has no json-server,
+ * so src/js/api/static-api.js reads this copy in demo mode.
+ */
+function demoData() {
+  const file = resolve(root, "api/db.json");
+  return {
+    name: "learnova-demo-data",
+    configureServer(server) {
+      server.middlewares.use("/data/db.json", (_req, res) => {
+        res.setHeader("Content-Type", "application/json");
+        res.end(readFileSync(file));
+      });
+    },
+    generateBundle() {
+      this.emitFile({ type: "asset", fileName: "data/db.json", source: readFileSync(file) });
+    }
+  };
+}
+
 export default defineConfig({
   base: "./",
   root: ".",
-  plugins: [ejsPages()],
+  plugins: [ejsPages(), demoData()],
   css: {
     preprocessorOptions: {
       scss: { api: "modern" }
