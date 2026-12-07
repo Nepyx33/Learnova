@@ -20,8 +20,51 @@
 }
 
 .filters {
+  // phones / tablets: filters collapse behind a button (JS); desktop: always visible
   &__toggle {
-    display: none; // collapsing on phones comes with JS in Lab 4
+    display: none;
+    width: 100%;
+
+    @at-root .has-js-menu & {
+      @include respond-below("lg") {
+        display: inline-flex;
+      }
+    }
+  }
+
+  @at-root .has-js-menu &__form {
+    @include respond-below("lg") {
+      display: none;
+      margin-top: space(3);
+    }
+  }
+
+  @at-root .has-js-menu &--open &__form {
+    @include respond-below("lg") {
+      display: grid;
+      @include animate(fade, $duration-base);
+    }
+  }
+
+  &__badge {
+    @include flex-center;
+    min-width: rem(22);
+    height: rem(22);
+    padding-inline: space(1);
+    @include text("caption");
+    color: c("surface");
+    background-color: c("primary");
+    border-radius: radius("full");
+  }
+
+  &__options {
+    display: grid;
+    gap: space(3);
+  }
+
+  &__loading {
+    @include text("small");
+    color: c("muted");
   }
 
   &__form {
@@ -93,6 +136,11 @@
 
   &__active {
     @include reset-list;
+
+    &:empty {
+      display: none;
+    }
+
     @include flex(row, center, flex-start, 2, wrap);
     margin-bottom: space(6);
   }
@@ -117,5 +165,14 @@
     width: auto;
     min-width: rem(200);
     @include select-arrow;
+  }
+}
+
+.active-filters__clear {
+  @include text("small-b");
+  color: c("primary");
+
+  &:hover {
+    text-decoration: underline;
   }
 }

@@ -1,0 +1,94 @@
+// Loading / error / empty states, skeletons, demo-mode banner (Lab 4)
+@use "../abstracts" as *;
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+
+  to {
+    background-position: -100% 0;
+  }
+}
+
+.skeleton {
+  display: block;
+  background: linear-gradient(90deg, c("border") 25%, c("bg") 50%, c("border") 75%);
+  background-size: 200% 100%;
+  border-radius: radius("sm");
+  animation: shimmer 1.4s linear infinite;
+
+  &--text {
+    height: rem(14);
+    width: 100%;
+  }
+
+  &--short {
+    width: 40%;
+  }
+
+  &--title {
+    height: rem(24);
+    width: 80%;
+  }
+
+  &--dark {
+    background: linear-gradient(90deg, tint("surface", 8%) 25%, tint("surface", 16%) 50%, tint("surface", 8%) 75%);
+    background-size: 200% 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+.state {
+  grid-column: 1 / -1;
+  display: grid;
+  justify-items: center;
+  gap: space(2);
+  padding: space(10) space(6);
+  text-align: center;
+  list-style: none;
+  @include surface("lg");
+
+  &__title {
+    @include text("h4");
+  }
+
+  &__text {
+    color: c("muted");
+  }
+
+  &__actions {
+    @include flex(row, center, center, 3, wrap);
+    margin-top: space(2);
+  }
+
+  &--error {
+    border-color: c("error-soft");
+    background-color: mix-colors("error-soft", "surface", 40%);
+
+    .state__title {
+      color: c("error");
+    }
+  }
+
+  &--page {
+    margin-block: space(12);
+  }
+}
+
+.api-status {
+  @include container;
+  padding-block: space(2);
+  @include text("caption");
+  color: c("warning");
+  background-color: c("warning-soft");
+  border-bottom: 1px solid tint("warning", 25%);
+  max-width: none;
+
+  code {
+    font-size: rem(12);
+  }
+}

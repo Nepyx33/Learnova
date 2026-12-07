@@ -44,6 +44,34 @@
     }
   }
 
+  &__helpful {
+    justify-self: start;
+    @include flex(row, center, flex-start, 2);
+    min-height: rem(32);
+    padding: space(1) space(3);
+    @include text("caption");
+    color: c("muted");
+    border: 1px solid c("border");
+    border-radius: radius("full");
+    @include transition(color, border-color, background-color);
+
+    &::before {
+      content: "👍";
+    }
+
+    &:hover {
+      color: c("primary");
+      border-color: c("primary-line");
+    }
+
+    &[aria-pressed="true"] {
+      color: c("primary");
+      background-color: c("primary-soft");
+      border-color: c("primary-line");
+      cursor: default;
+    }
+  }
+
   @include respond("lg") {
     padding: space(6);
   }
