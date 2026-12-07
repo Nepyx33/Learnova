@@ -259,59 +259,4665 @@
   "t5_courses": [
     {
       "id": 1,
-      "title": "JS for Beginners",
+      "title": "Modern JavaScript from Zero to Pro",
+      "slug": "modern-javascript-from-zero-to-pro",
       "categoryId": 1,
+      "category": "frontend",
+      "categoryName": "Frontend",
+      "level": "Beginner",
       "instructorId": 1,
-      "rating": 4.6,
-      "price": 29
+      "instructor": "Olena Kovalenko",
+      "rating": 4.9,
+      "reviewsCount": 2341,
+      "students": 12480,
+      "hours": 32,
+      "lessons": 186,
+      "price": 49,
+      "oldPrice": 89,
+      "tag": "Bestseller",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-11-07",
+      "description": "Master the language of the web: from variables and functions to async code, modules and the DOM. Build 12 real projects and get ready for React.",
+      "learn": [
+        "Set up a modern development environment",
+        "Write semantic, accessible markup",
+        "Build components and manage state",
+        "Work with the DOM and browser events",
+        "Fetch data from REST APIs",
+        "Publish a portfolio project"
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "DOM",
+        "Git",
+        "DevTools"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "5h 35m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "22:01",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "20:49",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "13:41",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with the DOM",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with the dom",
+              "duration": "11:07",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with the dom",
+              "duration": "17:30",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with the dom",
+              "duration": "13:24",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Asynchronous code",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: asynchronous code",
+              "duration": "13:00",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: asynchronous code",
+              "duration": "12:26",
+              "preview": false
+            },
+            {
+              "title": "Mini project: asynchronous code",
+              "duration": "14:11",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Components and state",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Common mistakes: components and state",
+              "duration": "11:48",
+              "preview": false
+            },
+            {
+              "title": "Mini project: components and state",
+              "duration": "08:08",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: components and state",
+              "duration": "20:08",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing and debugging",
+          "duration": "5h 20m",
+          "lessons": [
+            {
+              "title": "Mini project: testing and debugging",
+              "duration": "06:55",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing and debugging",
+              "duration": "06:13",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing and debugging",
+              "duration": "12:10",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "5h 20m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "15:20",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "12:34",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "12:11",
+              "preview": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 2,
-      "title": "CSS Mastery",
+      "title": "React & Redux: Build Real Apps",
+      "slug": "react--redux-build-real-apps",
       "categoryId": 1,
+      "category": "frontend",
+      "categoryName": "Frontend",
+      "level": "Intermediate",
       "instructorId": 2,
+      "instructor": "Maksym Bondar",
+      "rating": 4.6,
+      "reviewsCount": 896,
+      "students": 1812,
+      "hours": 28,
+      "lessons": 135,
+      "price": 59,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-10-29",
+      "description": "A intermediate Frontend course: React & Redux: Build Real Apps. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Set up a modern development environment",
+        "Write semantic, accessible markup",
+        "Build components and manage state",
+        "Work with the DOM and browser events",
+        "Fetch data from REST APIs",
+        "Publish a portfolio project"
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "DOM",
+        "Git",
+        "DevTools"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "06:47",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "17:54",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "18:01",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with the DOM",
+          "duration": "4h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with the dom",
+              "duration": "17:24",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with the dom",
+              "duration": "06:28",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with the dom",
+              "duration": "07:45",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Asynchronous code",
+          "duration": "4h 20m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: asynchronous code",
+              "duration": "12:07",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: asynchronous code",
+              "duration": "13:59",
+              "preview": false
+            },
+            {
+              "title": "Mini project: asynchronous code",
+              "duration": "20:22",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Components and state",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Common mistakes: components and state",
+              "duration": "22:16",
+              "preview": false
+            },
+            {
+              "title": "Mini project: components and state",
+              "duration": "20:06",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: components and state",
+              "duration": "17:55",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing and debugging",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: testing and debugging",
+              "duration": "07:27",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing and debugging",
+              "duration": "08:13",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing and debugging",
+              "duration": "16:32",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "10:21",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "14:59",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "08:19",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "HTML & CSS: Responsive Layouts",
+      "slug": "html--css-responsive-layouts",
+      "categoryId": 1,
+      "category": "frontend",
+      "categoryName": "Frontend",
+      "level": "Beginner",
+      "instructorId": 1,
+      "instructor": "Olena Kovalenko",
+      "rating": 4.7,
+      "reviewsCount": 2289,
+      "students": 5239,
+      "hours": 14,
+      "lessons": 79,
+      "price": 0,
+      "oldPrice": null,
+      "tag": "Free",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-10-14",
+      "description": "A beginner Frontend course: HTML & CSS: Responsive Layouts. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Set up a modern development environment",
+        "Write semantic, accessible markup",
+        "Build components and manage state",
+        "Work with the DOM and browser events",
+        "Fetch data from REST APIs",
+        "Publish a portfolio project"
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "DOM",
+        "Git",
+        "DevTools"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "12:08",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "10:40",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "19:06",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with the DOM",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with the dom",
+              "duration": "19:23",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with the dom",
+              "duration": "10:03",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with the dom",
+              "duration": "19:18",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Asynchronous code",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: asynchronous code",
+              "duration": "20:59",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: asynchronous code",
+              "duration": "11:33",
+              "preview": false
+            },
+            {
+              "title": "Mini project: asynchronous code",
+              "duration": "20:31",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Components and state",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Common mistakes: components and state",
+              "duration": "21:17",
+              "preview": false
+            },
+            {
+              "title": "Mini project: components and state",
+              "duration": "15:30",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: components and state",
+              "duration": "18:57",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing and debugging",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Mini project: testing and debugging",
+              "duration": "09:24",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing and debugging",
+              "duration": "11:40",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing and debugging",
+              "duration": "21:55",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "TypeScript for JavaScript Developers",
+      "slug": "typescript-for-javascript-developers",
+      "categoryId": 1,
+      "category": "frontend",
+      "categoryName": "Frontend",
+      "level": "Advanced",
+      "instructorId": 2,
+      "instructor": "Maksym Bondar",
+      "rating": 4.6,
+      "reviewsCount": 521,
+      "students": 15511,
+      "hours": 18,
+      "lessons": 94,
+      "price": 55,
+      "oldPrice": 69,
+      "tag": "New",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-10-05",
+      "description": "A advanced Frontend course: TypeScript for JavaScript Developers. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Set up a modern development environment",
+        "Write semantic, accessible markup",
+        "Build components and manage state",
+        "Work with the DOM and browser events",
+        "Fetch data from REST APIs",
+        "Publish a portfolio project"
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "DOM",
+        "Git",
+        "DevTools"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "3h 20m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "06:30",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "14:20",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "14:29",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with the DOM",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with the dom",
+              "duration": "22:41",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with the dom",
+              "duration": "17:22",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with the dom",
+              "duration": "14:41",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Asynchronous code",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: asynchronous code",
+              "duration": "19:22",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: asynchronous code",
+              "duration": "11:55",
+              "preview": false
+            },
+            {
+              "title": "Mini project: asynchronous code",
+              "duration": "20:23",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Components and state",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Common mistakes: components and state",
+              "duration": "22:09",
+              "preview": false
+            },
+            {
+              "title": "Mini project: components and state",
+              "duration": "22:10",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: components and state",
+              "duration": "12:53",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing and debugging",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: testing and debugging",
+              "duration": "21:18",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing and debugging",
+              "duration": "08:46",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing and debugging",
+              "duration": "19:10",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Node.js REST API Development",
+      "slug": "node-js-rest-api-development",
+      "categoryId": 2,
+      "category": "backend",
+      "categoryName": "Backend",
+      "level": "Intermediate",
+      "instructorId": 3,
+      "instructor": "Andrii Melnyk",
+      "rating": 4.3,
+      "reviewsCount": 2321,
+      "students": 5675,
+      "hours": 24,
+      "lessons": 117,
+      "price": 55,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-09-19",
+      "description": "A intermediate Backend course: Node.js REST API Development. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Design REST APIs and data models",
+        "Work with databases and migrations",
+        "Handle authentication and errors",
+        "Write tests for your services",
+        "Deploy a backend to the cloud",
+        "Document APIs with OpenAPI"
+      ],
+      "skills": [
+        "APIs",
+        "SQL",
+        "Auth",
+        "Testing",
+        "Docker",
+        "OpenAPI"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "11:30",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "12:35",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "07:26",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data modelling",
+          "duration": "4h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: data modelling",
+              "duration": "17:24",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: data modelling",
+              "duration": "08:37",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: data modelling",
+              "duration": "12:15",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Building the API",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: building the api",
+              "duration": "06:22",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: building the api",
+              "duration": "18:17",
+              "preview": false
+            },
+            {
+              "title": "Mini project: building the api",
+              "duration": "19:55",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Authentication",
+          "duration": "4h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: authentication",
+              "duration": "17:02",
+              "preview": false
+            },
+            {
+              "title": "Mini project: authentication",
+              "duration": "15:06",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: authentication",
+              "duration": "15:34",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "15:22",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "10:26",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "19:52",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "20:09",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "11:38",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "18:36",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "SQL & PostgreSQL Mastery",
+      "slug": "sql--postgresql-mastery",
+      "categoryId": 2,
+      "category": "backend",
+      "categoryName": "Backend",
+      "level": "Beginner",
+      "instructorId": 4,
+      "instructor": "Dmytro Savchuk",
+      "rating": 4.9,
+      "reviewsCount": 2485,
+      "students": 12500,
+      "hours": 16,
+      "lessons": 86,
+      "price": 39,
+      "oldPrice": 59,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-09-10",
+      "description": "A beginner Backend course: SQL & PostgreSQL Mastery. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Design REST APIs and data models",
+        "Work with databases and migrations",
+        "Handle authentication and errors",
+        "Write tests for your services",
+        "Deploy a backend to the cloud",
+        "Document APIs with OpenAPI"
+      ],
+      "skills": [
+        "APIs",
+        "SQL",
+        "Auth",
+        "Testing",
+        "Docker",
+        "OpenAPI"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "11:38",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "14:47",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "15:31",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data modelling",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Core concepts: data modelling",
+              "duration": "19:01",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: data modelling",
+              "duration": "16:19",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: data modelling",
+              "duration": "21:59",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Building the API",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: building the api",
+              "duration": "10:30",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: building the api",
+              "duration": "06:07",
+              "preview": false
+            },
+            {
+              "title": "Mini project: building the api",
+              "duration": "20:15",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Authentication",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Common mistakes: authentication",
+              "duration": "07:50",
+              "preview": false
+            },
+            {
+              "title": "Mini project: authentication",
+              "duration": "10:52",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: authentication",
+              "duration": "18:00",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "14:15",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "21:50",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "07:15",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Python Backend with FastAPI",
+      "slug": "python-backend-with-fastapi",
+      "categoryId": 2,
+      "category": "backend",
+      "categoryName": "Backend",
+      "level": "Intermediate",
+      "instructorId": 3,
+      "instructor": "Andrii Melnyk",
+      "rating": 5.0,
+      "reviewsCount": 1197,
+      "students": 10968,
+      "hours": 22,
+      "lessons": 113,
+      "price": 49,
+      "oldPrice": null,
+      "tag": "New",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-09-03",
+      "description": "A intermediate Backend course: Python Backend with FastAPI. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Design REST APIs and data models",
+        "Work with databases and migrations",
+        "Handle authentication and errors",
+        "Write tests for your services",
+        "Deploy a backend to the cloud",
+        "Document APIs with OpenAPI"
+      ],
+      "skills": [
+        "APIs",
+        "SQL",
+        "Auth",
+        "Testing",
+        "Docker",
+        "OpenAPI"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "20:22",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "17:43",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "10:02",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data modelling",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Core concepts: data modelling",
+              "duration": "14:35",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: data modelling",
+              "duration": "20:43",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: data modelling",
+              "duration": "09:56",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Building the API",
+          "duration": "3h 20m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: building the api",
+              "duration": "06:27",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: building the api",
+              "duration": "19:38",
+              "preview": false
+            },
+            {
+              "title": "Mini project: building the api",
+              "duration": "21:54",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Authentication",
+          "duration": "3h 50m",
+          "lessons": [
+            {
+              "title": "Common mistakes: authentication",
+              "duration": "21:25",
+              "preview": false
+            },
+            {
+              "title": "Mini project: authentication",
+              "duration": "12:57",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: authentication",
+              "duration": "15:29",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "15:53",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "06:44",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "19:37",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "21:58",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "15:09",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "11:30",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "System Design for Developers",
+      "slug": "system-design-for-developers",
+      "categoryId": 2,
+      "category": "backend",
+      "categoryName": "Backend",
+      "level": "Advanced",
+      "instructorId": 4,
+      "instructor": "Dmytro Savchuk",
       "rating": 4.8,
-      "price": 19
+      "reviewsCount": 837,
+      "students": 12586,
+      "hours": 20,
+      "lessons": 98,
+      "price": 79,
+      "oldPrice": 99,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-08-24",
+      "description": "A advanced Backend course: System Design for Developers. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Design REST APIs and data models",
+        "Work with databases and migrations",
+        "Handle authentication and errors",
+        "Write tests for your services",
+        "Deploy a backend to the cloud",
+        "Document APIs with OpenAPI"
+      ],
+      "skills": [
+        "APIs",
+        "SQL",
+        "Auth",
+        "Testing",
+        "Docker",
+        "OpenAPI"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "20:09",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "11:39",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "11:26",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data modelling",
+          "duration": "3h 20m",
+          "lessons": [
+            {
+              "title": "Core concepts: data modelling",
+              "duration": "08:39",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: data modelling",
+              "duration": "12:02",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: data modelling",
+              "duration": "09:42",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Building the API",
+          "duration": "3h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: building the api",
+              "duration": "08:17",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: building the api",
+              "duration": "07:36",
+              "preview": false
+            },
+            {
+              "title": "Mini project: building the api",
+              "duration": "09:47",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Authentication",
+          "duration": "3h 50m",
+          "lessons": [
+            {
+              "title": "Common mistakes: authentication",
+              "duration": "10:00",
+              "preview": false
+            },
+            {
+              "title": "Mini project: authentication",
+              "duration": "19:05",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: authentication",
+              "duration": "16:43",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "3h 50m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "21:22",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "17:58",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "07:08",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "10:36",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "22:18",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "13:16",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Python for Data Analysis",
+      "slug": "python-for-data-analysis",
+      "categoryId": 3,
+      "category": "data-science",
+      "categoryName": "Data Science",
+      "level": "Beginner",
+      "instructorId": 5,
+      "instructor": "Iryna Shevchenko",
+      "rating": 4.8,
+      "reviewsCount": 2270,
+      "students": 11733,
+      "hours": 30,
+      "lessons": 154,
+      "price": 45,
+      "oldPrice": 75,
+      "tag": "Bestseller",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-08-08",
+      "description": "A beginner Data Science course: Python for Data Analysis. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Clean and explore real datasets",
+        "Visualise data with charts",
+        "Apply statistics to business questions",
+        "Train and evaluate models",
+        "Present results to non-technical people",
+        "Build a data portfolio"
+      ],
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "Statistics",
+        "Jupyter"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "07:05",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "09:32",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "20:15",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with data",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with data",
+              "duration": "20:30",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with data",
+              "duration": "16:06",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with data",
+              "duration": "22:01",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visualisation",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: visualisation",
+              "duration": "07:54",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: visualisation",
+              "duration": "10:27",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visualisation",
+              "duration": "13:47",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Modelling",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: modelling",
+              "duration": "08:58",
+              "preview": false
+            },
+            {
+              "title": "Mini project: modelling",
+              "duration": "21:52",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: modelling",
+              "duration": "12:08",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Evaluation",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Mini project: evaluation",
+              "duration": "17:53",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: evaluation",
+              "duration": "13:18",
+              "preview": false
+            },
+            {
+              "title": "Introduction: evaluation",
+              "duration": "16:59",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "5h 35m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "18:24",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "10:46",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "17:41",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Machine Learning with scikit-learn",
+      "slug": "machine-learning-with-scikit-learn",
+      "categoryId": 3,
+      "category": "data-science",
+      "categoryName": "Data Science",
+      "level": "Advanced",
+      "instructorId": 5,
+      "instructor": "Iryna Shevchenko",
+      "rating": 4.9,
+      "reviewsCount": 1055,
+      "students": 8568,
+      "hours": 34,
+      "lessons": 164,
+      "price": 79,
+      "oldPrice": null,
+      "tag": "New",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-07-28",
+      "description": "A advanced Data Science course: Machine Learning with scikit-learn. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Clean and explore real datasets",
+        "Visualise data with charts",
+        "Apply statistics to business questions",
+        "Train and evaluate models",
+        "Present results to non-technical people",
+        "Build a data portfolio"
+      ],
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "Statistics",
+        "Jupyter"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "21:19",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "19:20",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "20:29",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with data",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with data",
+              "duration": "12:09",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with data",
+              "duration": "11:04",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with data",
+              "duration": "17:55",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visualisation",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: visualisation",
+              "duration": "21:09",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: visualisation",
+              "duration": "14:07",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visualisation",
+              "duration": "14:52",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Modelling",
+          "duration": "5h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: modelling",
+              "duration": "15:43",
+              "preview": false
+            },
+            {
+              "title": "Mini project: modelling",
+              "duration": "13:02",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: modelling",
+              "duration": "21:57",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Evaluation",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Mini project: evaluation",
+              "duration": "17:59",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: evaluation",
+              "duration": "17:20",
+              "preview": false
+            },
+            {
+              "title": "Introduction: evaluation",
+              "duration": "07:44",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "20:30",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "10:07",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "16:18",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Statistics for Data Science",
+      "slug": "statistics-for-data-science",
+      "categoryId": 3,
+      "category": "data-science",
+      "categoryName": "Data Science",
+      "level": "Beginner",
+      "instructorId": 5,
+      "instructor": "Iryna Shevchenko",
+      "rating": 4.8,
+      "reviewsCount": 742,
+      "students": 2322,
+      "hours": 12,
+      "lessons": 63,
+      "price": 0,
+      "oldPrice": null,
+      "tag": "Free",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-07-14",
+      "description": "A beginner Data Science course: Statistics for Data Science. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Clean and explore real datasets",
+        "Visualise data with charts",
+        "Apply statistics to business questions",
+        "Train and evaluate models",
+        "Present results to non-technical people",
+        "Build a data portfolio"
+      ],
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "Statistics",
+        "Jupyter"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "2h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "20:10",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "13:11",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "12:02",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with data",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with data",
+              "duration": "14:00",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with data",
+              "duration": "20:03",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with data",
+              "duration": "20:49",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visualisation",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: visualisation",
+              "duration": "11:02",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: visualisation",
+              "duration": "07:35",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visualisation",
+              "duration": "22:36",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Modelling",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Common mistakes: modelling",
+              "duration": "09:45",
+              "preview": false
+            },
+            {
+              "title": "Mini project: modelling",
+              "duration": "08:15",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: modelling",
+              "duration": "21:05",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Evaluation",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Mini project: evaluation",
+              "duration": "07:43",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: evaluation",
+              "duration": "13:41",
+              "preview": false
+            },
+            {
+              "title": "Introduction: evaluation",
+              "duration": "07:31",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Deep Learning with PyTorch",
+      "slug": "deep-learning-with-pytorch",
+      "categoryId": 3,
+      "category": "data-science",
+      "categoryName": "Data Science",
+      "level": "Advanced",
+      "instructorId": 5,
+      "instructor": "Iryna Shevchenko",
+      "rating": 4.8,
+      "reviewsCount": 493,
+      "students": 12388,
+      "hours": 40,
+      "lessons": 199,
+      "price": 89,
+      "oldPrice": 119,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-07-05",
+      "description": "A advanced Data Science course: Deep Learning with PyTorch. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Clean and explore real datasets",
+        "Visualise data with charts",
+        "Apply statistics to business questions",
+        "Train and evaluate models",
+        "Present results to non-technical people",
+        "Build a data portfolio"
+      ],
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "Statistics",
+        "Jupyter"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "6h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "12:39",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "06:28",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "17:31",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Working with data",
+          "duration": "6h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: working with data",
+              "duration": "18:33",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: working with data",
+              "duration": "10:46",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: working with data",
+              "duration": "06:58",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visualisation",
+          "duration": "6h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: visualisation",
+              "duration": "20:57",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: visualisation",
+              "duration": "13:35",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visualisation",
+              "duration": "09:08",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Modelling",
+          "duration": "6h 35m",
+          "lessons": [
+            {
+              "title": "Common mistakes: modelling",
+              "duration": "21:05",
+              "preview": false
+            },
+            {
+              "title": "Mini project: modelling",
+              "duration": "14:52",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: modelling",
+              "duration": "18:20",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Evaluation",
+          "duration": "6h 20m",
+          "lessons": [
+            {
+              "title": "Mini project: evaluation",
+              "duration": "10:34",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: evaluation",
+              "duration": "08:30",
+              "preview": false
+            },
+            {
+              "title": "Introduction: evaluation",
+              "duration": "13:44",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "6h 05m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "19:36",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "13:17",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "07:31",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Docker & Kubernetes in Practice",
+      "slug": "docker--kubernetes-in-practice",
+      "categoryId": 4,
+      "category": "devops",
+      "categoryName": "DevOps",
+      "level": "Advanced",
+      "instructorId": 6,
+      "instructor": "Taras Hnatiuk",
+      "rating": 4.6,
+      "reviewsCount": 498,
+      "students": 13474,
+      "hours": 20,
+      "lessons": 102,
+      "price": 69,
+      "oldPrice": null,
+      "tag": "New",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-06-28",
+      "description": "A advanced DevOps course: Docker & Kubernetes in Practice. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Automate routine tasks with scripts",
+        "Package apps into containers",
+        "Build CI/CD pipelines",
+        "Monitor services and read logs",
+        "Manage infrastructure as code",
+        "Recover from incidents"
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform",
+        "Monitoring"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "18:35",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "10:20",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "08:19",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Containers",
+          "duration": "3h 20m",
+          "lessons": [
+            {
+              "title": "Core concepts: containers",
+              "duration": "10:16",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: containers",
+              "duration": "21:43",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: containers",
+              "duration": "16:18",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Pipelines",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: pipelines",
+              "duration": "08:34",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: pipelines",
+              "duration": "06:01",
+              "preview": false
+            },
+            {
+              "title": "Mini project: pipelines",
+              "duration": "09:03",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure",
+          "duration": "3h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: infrastructure",
+              "duration": "17:27",
+              "preview": false
+            },
+            {
+              "title": "Mini project: infrastructure",
+              "duration": "14:39",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: infrastructure",
+              "duration": "06:14",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Observability",
+          "duration": "3h 50m",
+          "lessons": [
+            {
+              "title": "Mini project: observability",
+              "duration": "10:23",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: observability",
+              "duration": "12:21",
+              "preview": false
+            },
+            {
+              "title": "Introduction: observability",
+              "duration": "17:00",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "3h 20m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "11:46",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "09:17",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "22:38",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Linux and Bash for Developers",
+      "slug": "linux-and-bash-for-developers",
+      "categoryId": 4,
+      "category": "devops",
+      "categoryName": "DevOps",
+      "level": "Beginner",
+      "instructorId": 6,
+      "instructor": "Taras Hnatiuk",
+      "rating": 4.6,
+      "reviewsCount": 2486,
+      "students": 11108,
+      "hours": 10,
+      "lessons": 61,
+      "price": 29,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-06-18",
+      "description": "A beginner DevOps course: Linux and Bash for Developers. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Automate routine tasks with scripts",
+        "Package apps into containers",
+        "Build CI/CD pipelines",
+        "Monitor services and read logs",
+        "Manage infrastructure as code",
+        "Recover from incidents"
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform",
+        "Monitoring"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "21:38",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "06:06",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "10:52",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Containers",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: containers",
+              "duration": "07:13",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: containers",
+              "duration": "06:02",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: containers",
+              "duration": "13:30",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Pipelines",
+          "duration": "1h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: pipelines",
+              "duration": "18:29",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: pipelines",
+              "duration": "12:12",
+              "preview": false
+            },
+            {
+              "title": "Mini project: pipelines",
+              "duration": "14:52",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure",
+          "duration": "1h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: infrastructure",
+              "duration": "15:35",
+              "preview": false
+            },
+            {
+              "title": "Mini project: infrastructure",
+              "duration": "22:22",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: infrastructure",
+              "duration": "13:23",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Observability",
+          "duration": "1h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: observability",
+              "duration": "13:52",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: observability",
+              "duration": "07:39",
+              "preview": false
+            },
+            {
+              "title": "Introduction: observability",
+              "duration": "21:25",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "CI/CD with GitHub Actions",
+      "slug": "ci-cd-with-github-actions",
+      "categoryId": 4,
+      "category": "devops",
+      "categoryName": "DevOps",
+      "level": "Intermediate",
+      "instructorId": 6,
+      "instructor": "Taras Hnatiuk",
+      "rating": 4.3,
+      "reviewsCount": 1898,
+      "students": 7092,
+      "hours": 8,
+      "lessons": 40,
+      "price": 35,
+      "oldPrice": 49,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-06-06",
+      "description": "A intermediate DevOps course: CI/CD with GitHub Actions. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Automate routine tasks with scripts",
+        "Package apps into containers",
+        "Build CI/CD pipelines",
+        "Monitor services and read logs",
+        "Manage infrastructure as code",
+        "Recover from incidents"
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform",
+        "Monitoring"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "06:06",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "22:38",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "11:52",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Containers",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: containers",
+              "duration": "06:20",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: containers",
+              "duration": "06:39",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: containers",
+              "duration": "15:32",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Pipelines",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: pipelines",
+              "duration": "22:30",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: pipelines",
+              "duration": "18:28",
+              "preview": false
+            },
+            {
+              "title": "Mini project: pipelines",
+              "duration": "07:34",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure",
+          "duration": "1h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: infrastructure",
+              "duration": "19:23",
+              "preview": false
+            },
+            {
+              "title": "Mini project: infrastructure",
+              "duration": "06:43",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: infrastructure",
+              "duration": "22:13",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Observability",
+          "duration": "1h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: observability",
+              "duration": "15:04",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: observability",
+              "duration": "06:05",
+              "preview": false
+            },
+            {
+              "title": "Introduction: observability",
+              "duration": "17:39",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Terraform: Infrastructure as Code",
+      "slug": "terraform-infrastructure-as-code",
+      "categoryId": 4,
+      "category": "devops",
+      "categoryName": "DevOps",
+      "level": "Intermediate",
+      "instructorId": 6,
+      "instructor": "Taras Hnatiuk",
+      "rating": 4.9,
+      "reviewsCount": 551,
+      "students": 8841,
+      "hours": 15,
+      "lessons": 85,
+      "price": 59,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-05-26",
+      "description": "A intermediate DevOps course: Terraform: Infrastructure as Code. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Automate routine tasks with scripts",
+        "Package apps into containers",
+        "Build CI/CD pipelines",
+        "Monitor services and read logs",
+        "Manage infrastructure as code",
+        "Recover from incidents"
+      ],
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform",
+        "Monitoring"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "16:24",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "16:06",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "17:15",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Containers",
+          "duration": "2h 05m",
+          "lessons": [
+            {
+              "title": "Core concepts: containers",
+              "duration": "12:18",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: containers",
+              "duration": "15:51",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: containers",
+              "duration": "14:51",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Pipelines",
+          "duration": "2h 05m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: pipelines",
+              "duration": "11:04",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: pipelines",
+              "duration": "19:49",
+              "preview": false
+            },
+            {
+              "title": "Mini project: pipelines",
+              "duration": "11:14",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure",
+          "duration": "2h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: infrastructure",
+              "duration": "19:26",
+              "preview": false
+            },
+            {
+              "title": "Mini project: infrastructure",
+              "duration": "13:27",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: infrastructure",
+              "duration": "21:33",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Observability",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Mini project: observability",
+              "duration": "15:26",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: observability",
+              "duration": "14:05",
+              "preview": false
+            },
+            {
+              "title": "Introduction: observability",
+              "duration": "16:11",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Flutter: Cross-platform Mobile Apps",
+      "slug": "flutter-cross-platform-mobile-apps",
+      "categoryId": 5,
+      "category": "mobile",
+      "categoryName": "Mobile",
+      "level": "Intermediate",
+      "instructorId": 7,
+      "instructor": "Sofiia Lysenko",
+      "rating": 5.0,
+      "reviewsCount": 1100,
+      "students": 15946,
+      "hours": 26,
+      "lessons": 140,
+      "price": 52,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-05-12",
+      "description": "A intermediate Mobile course: Flutter: Cross-platform Mobile Apps. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Build screens with a modern UI toolkit",
+        "Navigate between screens",
+        "Store data on the device",
+        "Call REST APIs from the app",
+        "Test on real devices",
+        "Publish to the store"
+      ],
+      "skills": [
+        "Mobile UI",
+        "Navigation",
+        "State",
+        "REST",
+        "Testing",
+        "Publishing"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "4h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "16:12",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "20:41",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "18:59",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Layouts and widgets",
+          "duration": "4h 20m",
+          "lessons": [
+            {
+              "title": "Core concepts: layouts and widgets",
+              "duration": "21:53",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: layouts and widgets",
+              "duration": "09:00",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: layouts and widgets",
+              "duration": "12:43",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "duration": "4h 20m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: navigation",
+              "duration": "09:05",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: navigation",
+              "duration": "16:09",
+              "preview": false
+            },
+            {
+              "title": "Mini project: navigation",
+              "duration": "17:39",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data and APIs",
+          "duration": "4h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: data and apis",
+              "duration": "20:47",
+              "preview": false
+            },
+            {
+              "title": "Mini project: data and apis",
+              "duration": "16:52",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: data and apis",
+              "duration": "11:45",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "4h 05m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "17:06",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "08:12",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "12:20",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "11:29",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "08:15",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "18:34",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Android with Kotlin",
+      "slug": "android-with-kotlin",
+      "categoryId": 5,
+      "category": "mobile",
+      "categoryName": "Mobile",
+      "level": "Beginner",
+      "instructorId": 7,
+      "instructor": "Sofiia Lysenko",
+      "rating": 4.7,
+      "reviewsCount": 2380,
+      "students": 1268,
+      "hours": 30,
+      "lessons": 156,
+      "price": 49,
+      "oldPrice": 69,
+      "tag": "Bestseller",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-05-06",
+      "description": "A beginner Mobile course: Android with Kotlin. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Build screens with a modern UI toolkit",
+        "Navigate between screens",
+        "Store data on the device",
+        "Call REST APIs from the app",
+        "Test on real devices",
+        "Publish to the store"
+      ],
+      "skills": [
+        "Mobile UI",
+        "Navigation",
+        "State",
+        "REST",
+        "Testing",
+        "Publishing"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "5h 20m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "15:57",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "21:41",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "08:36",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Layouts and widgets",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Core concepts: layouts and widgets",
+              "duration": "15:26",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: layouts and widgets",
+              "duration": "16:54",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: layouts and widgets",
+              "duration": "08:33",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "duration": "5h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: navigation",
+              "duration": "07:14",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: navigation",
+              "duration": "19:15",
+              "preview": false
+            },
+            {
+              "title": "Mini project: navigation",
+              "duration": "14:42",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data and APIs",
+          "duration": "5h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: data and apis",
+              "duration": "10:17",
+              "preview": false
+            },
+            {
+              "title": "Mini project: data and apis",
+              "duration": "09:35",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: data and apis",
+              "duration": "21:27",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "5h 20m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "18:54",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "13:05",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "20:22",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "5h 20m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "08:00",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "10:23",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "06:01",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "iOS Development with SwiftUI",
+      "slug": "ios-development-with-swiftui",
+      "categoryId": 5,
+      "category": "mobile",
+      "categoryName": "Mobile",
+      "level": "Intermediate",
+      "instructorId": 7,
+      "instructor": "Sofiia Lysenko",
+      "rating": 4.8,
+      "reviewsCount": 2835,
+      "students": 1409,
+      "hours": 24,
+      "lessons": 119,
+      "price": 59,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-04-25",
+      "description": "A intermediate Mobile course: iOS Development with SwiftUI. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Build screens with a modern UI toolkit",
+        "Navigate between screens",
+        "Store data on the device",
+        "Call REST APIs from the app",
+        "Test on real devices",
+        "Publish to the store"
+      ],
+      "skills": [
+        "Mobile UI",
+        "Navigation",
+        "State",
+        "REST",
+        "Testing",
+        "Publishing"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "4h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "22:27",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "07:13",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "06:26",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Layouts and widgets",
+          "duration": "4h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: layouts and widgets",
+              "duration": "19:58",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: layouts and widgets",
+              "duration": "18:00",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: layouts and widgets",
+              "duration": "11:57",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: navigation",
+              "duration": "10:19",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: navigation",
+              "duration": "12:27",
+              "preview": false
+            },
+            {
+              "title": "Mini project: navigation",
+              "duration": "08:23",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data and APIs",
+          "duration": "4h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: data and apis",
+              "duration": "18:26",
+              "preview": false
+            },
+            {
+              "title": "Mini project: data and apis",
+              "duration": "12:17",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: data and apis",
+              "duration": "10:30",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "4h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "15:00",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "09:49",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "11:48",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Final project",
+          "duration": "4h 50m",
+          "lessons": [
+            {
+              "title": "Quiz and recap: final project",
+              "duration": "08:04",
+              "preview": false
+            },
+            {
+              "title": "Introduction: final project",
+              "duration": "18:02",
+              "preview": false
+            },
+            {
+              "title": "Core concepts: final project",
+              "duration": "19:56",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "React Native Essentials",
+      "slug": "react-native-essentials",
+      "categoryId": 5,
+      "category": "mobile",
+      "categoryName": "Mobile",
+      "level": "Beginner",
+      "instructorId": 2,
+      "instructor": "Maksym Bondar",
+      "rating": 4.8,
+      "reviewsCount": 2143,
+      "students": 2580,
+      "hours": 9,
+      "lessons": 44,
+      "price": 0,
+      "oldPrice": null,
+      "tag": "Free",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-04-13",
+      "description": "A beginner Mobile course: React Native Essentials. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Build screens with a modern UI toolkit",
+        "Navigate between screens",
+        "Store data on the device",
+        "Call REST APIs from the app",
+        "Test on real devices",
+        "Publish to the store"
+      ],
+      "skills": [
+        "Mobile UI",
+        "Navigation",
+        "State",
+        "REST",
+        "Testing",
+        "Publishing"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "08:17",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "10:48",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "17:21",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Layouts and widgets",
+          "duration": "1h 20m",
+          "lessons": [
+            {
+              "title": "Core concepts: layouts and widgets",
+              "duration": "10:18",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: layouts and widgets",
+              "duration": "22:57",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: layouts and widgets",
+              "duration": "08:18",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "duration": "1h 05m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: navigation",
+              "duration": "09:41",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: navigation",
+              "duration": "18:23",
+              "preview": false
+            },
+            {
+              "title": "Mini project: navigation",
+              "duration": "15:23",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Data and APIs",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Common mistakes: data and apis",
+              "duration": "20:55",
+              "preview": false
+            },
+            {
+              "title": "Mini project: data and apis",
+              "duration": "13:36",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: data and apis",
+              "duration": "10:16",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Testing",
+          "duration": "1h 05m",
+          "lessons": [
+            {
+              "title": "Mini project: testing",
+              "duration": "06:46",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: testing",
+              "duration": "18:08",
+              "preview": false
+            },
+            {
+              "title": "Introduction: testing",
+              "duration": "13:30",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "UI/UX Design Fundamentals",
+      "slug": "ui-ux-design-fundamentals",
+      "categoryId": 6,
+      "category": "design",
+      "categoryName": "Design",
+      "level": "Beginner",
+      "instructorId": 8,
+      "instructor": "Kateryna Moroz",
+      "rating": 4.4,
+      "reviewsCount": 1024,
+      "students": 10630,
+      "hours": 18,
+      "lessons": 95,
+      "price": 0,
+      "oldPrice": null,
+      "tag": "Free",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-04-01",
+      "description": "A beginner Design course: UI/UX Design Fundamentals. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Run user interviews",
+        "Create wireframes and prototypes",
+        "Build a component library",
+        "Apply typography and colour",
+        "Hand off designs to developers",
+        "Test usability"
+      ],
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Typography",
+        "Colour",
+        "Research",
+        "Design systems"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "18:24",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "15:54",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "11:37",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Research",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Core concepts: research",
+              "duration": "20:03",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: research",
+              "duration": "12:33",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: research",
+              "duration": "18:06",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Wireframes",
+          "duration": "3h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: wireframes",
+              "duration": "17:53",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: wireframes",
+              "duration": "19:08",
+              "preview": false
+            },
+            {
+              "title": "Mini project: wireframes",
+              "duration": "20:22",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visual design",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: visual design",
+              "duration": "21:00",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visual design",
+              "duration": "12:36",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: visual design",
+              "duration": "20:02",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Prototyping",
+          "duration": "3h 05m",
+          "lessons": [
+            {
+              "title": "Mini project: prototyping",
+              "duration": "08:07",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: prototyping",
+              "duration": "16:56",
+              "preview": false
+            },
+            {
+              "title": "Introduction: prototyping",
+              "duration": "10:23",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Figma for Developers",
+      "slug": "figma-for-developers",
+      "categoryId": 6,
+      "category": "design",
+      "categoryName": "Design",
+      "level": "Beginner",
+      "instructorId": 8,
+      "instructor": "Kateryna Moroz",
+      "rating": 4.5,
+      "reviewsCount": 661,
+      "students": 3361,
+      "hours": 6,
+      "lessons": 42,
+      "price": 19,
+      "oldPrice": 29,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-03-18",
+      "description": "A beginner Design course: Figma for Developers. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Run user interviews",
+        "Create wireframes and prototypes",
+        "Build a component library",
+        "Apply typography and colour",
+        "Hand off designs to developers",
+        "Test usability"
+      ],
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Typography",
+        "Colour",
+        "Research",
+        "Design systems"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "No prior experience needed"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "1h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "17:35",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "09:00",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "20:02",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Research",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: research",
+              "duration": "07:01",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: research",
+              "duration": "19:07",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: research",
+              "duration": "19:46",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Wireframes",
+          "duration": "1h 50m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: wireframes",
+              "duration": "13:34",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: wireframes",
+              "duration": "09:45",
+              "preview": false
+            },
+            {
+              "title": "Mini project: wireframes",
+              "duration": "08:46",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visual design",
+          "duration": "1h 05m",
+          "lessons": [
+            {
+              "title": "Common mistakes: visual design",
+              "duration": "07:04",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visual design",
+              "duration": "20:19",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: visual design",
+              "duration": "22:57",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Prototyping",
+          "duration": "1h 05m",
+          "lessons": [
+            {
+              "title": "Mini project: prototyping",
+              "duration": "14:07",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: prototyping",
+              "duration": "18:48",
+              "preview": false
+            },
+            {
+              "title": "Introduction: prototyping",
+              "duration": "15:16",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Design Systems in Practice",
+      "slug": "design-systems-in-practice",
+      "categoryId": 6,
+      "category": "design",
+      "categoryName": "Design",
+      "level": "Advanced",
+      "instructorId": 8,
+      "instructor": "Kateryna Moroz",
+      "rating": 4.8,
+      "reviewsCount": 1367,
+      "students": 2535,
+      "hours": 16,
+      "lessons": 76,
+      "price": 65,
+      "oldPrice": null,
+      "tag": "New",
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-03-06",
+      "description": "A advanced Design course: Design Systems in Practice. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Run user interviews",
+        "Create wireframes and prototypes",
+        "Build a component library",
+        "Apply typography and colour",
+        "Hand off designs to developers",
+        "Test usability"
+      ],
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Typography",
+        "Colour",
+        "Research",
+        "Design systems"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "20:39",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "22:41",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "18:11",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Research",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Core concepts: research",
+              "duration": "10:58",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: research",
+              "duration": "21:10",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: research",
+              "duration": "22:28",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Wireframes",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: wireframes",
+              "duration": "06:09",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: wireframes",
+              "duration": "19:17",
+              "preview": false
+            },
+            {
+              "title": "Mini project: wireframes",
+              "duration": "21:32",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visual design",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: visual design",
+              "duration": "13:42",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visual design",
+              "duration": "11:26",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: visual design",
+              "duration": "14:53",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Prototyping",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: prototyping",
+              "duration": "15:39",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: prototyping",
+              "duration": "09:12",
+              "preview": false
+            },
+            {
+              "title": "Introduction: prototyping",
+              "duration": "14:27",
+              "preview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "UX Research and Usability Testing",
+      "slug": "ux-research-and-usability-testing",
+      "categoryId": 6,
+      "category": "design",
+      "categoryName": "Design",
+      "level": "Intermediate",
+      "instructorId": 8,
+      "instructor": "Kateryna Moroz",
+      "rating": 4.8,
+      "reviewsCount": 2556,
+      "students": 8336,
+      "hours": 12,
+      "lessons": 64,
+      "price": 45,
+      "oldPrice": null,
+      "tag": null,
+      "saved": false,
+      "language": "English",
+      "createdAt": "2026-02-23",
+      "description": "A intermediate Design course: UX Research and Usability Testing. Learn by building real projects with feedback from a practising engineer.",
+      "learn": [
+        "Run user interviews",
+        "Create wireframes and prototypes",
+        "Build a component library",
+        "Apply typography and colour",
+        "Hand off designs to developers",
+        "Test usability"
+      ],
+      "skills": [
+        "Figma",
+        "Prototyping",
+        "Typography",
+        "Colour",
+        "Research",
+        "Design systems"
+      ],
+      "requirements": [
+        "A computer with internet access",
+        "Motivation to practise every week",
+        "Basic programming experience"
+      ],
+      "modules": [
+        {
+          "title": "Fundamentals",
+          "duration": "2h 05m",
+          "lessons": [
+            {
+              "title": "Introduction: fundamentals",
+              "duration": "15:04",
+              "preview": true
+            },
+            {
+              "title": "Core concepts: fundamentals",
+              "duration": "15:45",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: fundamentals",
+              "duration": "16:26",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Research",
+          "duration": "2h 50m",
+          "lessons": [
+            {
+              "title": "Core concepts: research",
+              "duration": "08:04",
+              "preview": false
+            },
+            {
+              "title": "Hands-on practice: research",
+              "duration": "15:04",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: research",
+              "duration": "11:02",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Wireframes",
+          "duration": "2h 05m",
+          "lessons": [
+            {
+              "title": "Hands-on practice: wireframes",
+              "duration": "22:26",
+              "preview": false
+            },
+            {
+              "title": "Common mistakes: wireframes",
+              "duration": "09:29",
+              "preview": false
+            },
+            {
+              "title": "Mini project: wireframes",
+              "duration": "19:04",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Visual design",
+          "duration": "2h 20m",
+          "lessons": [
+            {
+              "title": "Common mistakes: visual design",
+              "duration": "19:01",
+              "preview": false
+            },
+            {
+              "title": "Mini project: visual design",
+              "duration": "15:41",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: visual design",
+              "duration": "09:43",
+              "preview": false
+            }
+          ]
+        },
+        {
+          "title": "Prototyping",
+          "duration": "2h 35m",
+          "lessons": [
+            {
+              "title": "Mini project: prototyping",
+              "duration": "17:04",
+              "preview": false
+            },
+            {
+              "title": "Quiz and recap: prototyping",
+              "duration": "20:24",
+              "preview": false
+            },
+            {
+              "title": "Introduction: prototyping",
+              "duration": "09:10",
+              "preview": false
+            }
+          ]
+        }
+      ]
     }
   ],
   "t5_instructors": [
     {
       "id": 1,
-      "name": "John Smith"
+      "name": "Olena Kovalenko",
+      "role": "Senior Frontend Engineer",
+      "bio": "Olena has built web applications for product companies for 9 years and has mentored more than 300 junior developers.",
+      "rating": 4.6,
+      "students": 17719,
+      "courses": 2
     },
     {
       "id": 2,
-      "name": "Mary Johnson"
+      "name": "Maksym Bondar",
+      "role": "Frontend Team Lead",
+      "bio": "Maksym leads a team of 12 React developers and speaks at local JavaScript meetups.",
+      "rating": 4.9,
+      "students": 19903,
+      "courses": 3
+    },
+    {
+      "id": 3,
+      "name": "Andrii Melnyk",
+      "role": "Backend Engineer (Node.js)",
+      "bio": "Andrii designs APIs for fintech products and loves clean, well-tested code.",
+      "rating": 4.9,
+      "students": 16643,
+      "courses": 2
+    },
+    {
+      "id": 4,
+      "name": "Dmytro Savchuk",
+      "role": "Database Architect",
+      "bio": "Dmytro has 12 years of experience with PostgreSQL and data modelling for high-load systems.",
+      "rating": 4.6,
+      "students": 25086,
+      "courses": 2
+    },
+    {
+      "id": 5,
+      "name": "Iryna Shevchenko",
+      "role": "Data Scientist",
+      "bio": "Iryna builds machine learning models for e-commerce and teaches data analysis at a university.",
+      "rating": 4.8,
+      "students": 35011,
+      "courses": 4
+    },
+    {
+      "id": 6,
+      "name": "Taras Hnatiuk",
+      "role": "DevOps Engineer",
+      "bio": "Taras automates infrastructure with Docker, Kubernetes and Terraform for SaaS companies.",
+      "rating": 4.7,
+      "students": 40515,
+      "courses": 4
+    },
+    {
+      "id": 7,
+      "name": "Sofiia Lysenko",
+      "role": "Mobile Developer",
+      "bio": "Sofiia ships Flutter and Kotlin apps used by more than a million people.",
+      "rating": 4.7,
+      "students": 18623,
+      "courses": 3
+    },
+    {
+      "id": 8,
+      "name": "Kateryna Moroz",
+      "role": "Product Designer",
+      "bio": "Kateryna designs interfaces for B2B products and runs design system workshops.",
+      "rating": 4.9,
+      "students": 24862,
+      "courses": 4
     }
   ],
   "t5_categories": [
     {
       "id": 1,
-      "name": "Web Development"
+      "name": "Frontend",
+      "slug": "frontend"
     },
     {
       "id": 2,
-      "name": "Data Science"
+      "name": "Backend",
+      "slug": "backend"
+    },
+    {
+      "id": 3,
+      "name": "Data Science",
+      "slug": "data-science"
+    },
+    {
+      "id": 4,
+      "name": "DevOps",
+      "slug": "devops"
+    },
+    {
+      "id": 5,
+      "name": "Mobile",
+      "slug": "mobile"
+    },
+    {
+      "id": 6,
+      "name": "Design",
+      "slug": "design"
     }
   ],
   "t5_reviews": [
     {
       "id": 1,
       "courseId": 1,
-      "userId": 1,
-      "text": "Nice course",
+      "author": "Sofiia L.",
       "rating": 5,
-      "date": "2025-08-15"
-    }
-  ],
-  "t5_enrollments": [
+      "date": "2026-10-06",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 9
+    },
     {
-      "id": 1,
+      "id": 2,
       "courseId": 1,
-      "userId": 1,
-      "date": "2025-08-16"
+      "author": "Taras B.",
+      "rating": 4,
+      "date": "2026-08-25",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 19
+    },
+    {
+      "id": 3,
+      "courseId": 1,
+      "author": "Andrii P.",
+      "rating": 4,
+      "date": "2026-08-23",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 4
+    },
+    {
+      "id": 4,
+      "courseId": 1,
+      "author": "Kateryna K.",
+      "rating": 5,
+      "date": "2026-08-31",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 30
+    },
+    {
+      "id": 5,
+      "courseId": 2,
+      "author": "Bohdan T.",
+      "rating": 3,
+      "date": "2026-08-30",
+      "text": "Useful basics, but the advanced part felt rushed. Still worth it for the price.",
+      "helpful": 30
+    },
+    {
+      "id": 6,
+      "courseId": 2,
+      "author": "Iryna T.",
+      "rating": 4,
+      "date": "2026-11-05",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 5
+    },
+    {
+      "id": 7,
+      "courseId": 2,
+      "author": "Artem A.",
+      "rating": 5,
+      "date": "2026-09-18",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 38
+    },
+    {
+      "id": 8,
+      "courseId": 2,
+      "author": "Sofiia H.",
+      "rating": 5,
+      "date": "2026-07-24",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 26
+    },
+    {
+      "id": 9,
+      "courseId": 3,
+      "author": "Taras O.",
+      "rating": 4,
+      "date": "2026-06-30",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 32
+    },
+    {
+      "id": 10,
+      "courseId": 3,
+      "author": "Sofiia B.",
+      "rating": 5,
+      "date": "2026-08-18",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 37
+    },
+    {
+      "id": 11,
+      "courseId": 3,
+      "author": "Mariia H.",
+      "rating": 5,
+      "date": "2026-08-16",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 35
+    },
+    {
+      "id": 12,
+      "courseId": 4,
+      "author": "Taras T.",
+      "rating": 5,
+      "date": "2026-11-10",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 12
+    },
+    {
+      "id": 13,
+      "courseId": 4,
+      "author": "Iryna P.",
+      "rating": 4,
+      "date": "2026-07-28",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 39
+    },
+    {
+      "id": 14,
+      "courseId": 4,
+      "author": "Iryna D.",
+      "rating": 4,
+      "date": "2026-10-02",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 40
+    },
+    {
+      "id": 15,
+      "courseId": 4,
+      "author": "Mariia M.",
+      "rating": 3,
+      "date": "2026-09-21",
+      "text": "Useful basics, but the advanced part felt rushed. Still worth it for the price.",
+      "helpful": 10
+    },
+    {
+      "id": 16,
+      "courseId": 5,
+      "author": "Oleh K.",
+      "rating": 5,
+      "date": "2026-11-17",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 24
+    },
+    {
+      "id": 17,
+      "courseId": 5,
+      "author": "Anna K.",
+      "rating": 5,
+      "date": "2026-06-26",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 39
+    },
+    {
+      "id": 18,
+      "courseId": 5,
+      "author": "Bohdan K.",
+      "rating": 4,
+      "date": "2026-06-26",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 24
+    },
+    {
+      "id": 19,
+      "courseId": 6,
+      "author": "Kateryna H.",
+      "rating": 4,
+      "date": "2026-07-14",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 38
+    },
+    {
+      "id": 20,
+      "courseId": 6,
+      "author": "Nadiia O.",
+      "rating": 5,
+      "date": "2026-06-16",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 7
+    },
+    {
+      "id": 21,
+      "courseId": 6,
+      "author": "Andrii C.",
+      "rating": 5,
+      "date": "2026-09-02",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 18
+    },
+    {
+      "id": 22,
+      "courseId": 7,
+      "author": "Daria P.",
+      "rating": 4,
+      "date": "2026-07-02",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 3
+    },
+    {
+      "id": 23,
+      "courseId": 7,
+      "author": "Oleh T.",
+      "rating": 4,
+      "date": "2026-09-20",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 17
+    },
+    {
+      "id": 24,
+      "courseId": 7,
+      "author": "Oleh B.",
+      "rating": 4,
+      "date": "2026-11-11",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 21
+    },
+    {
+      "id": 25,
+      "courseId": 7,
+      "author": "Daria B.",
+      "rating": 5,
+      "date": "2026-08-06",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 31
+    },
+    {
+      "id": 26,
+      "courseId": 8,
+      "author": "Kateryna O.",
+      "rating": 5,
+      "date": "2026-10-14",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 15
+    },
+    {
+      "id": 27,
+      "courseId": 8,
+      "author": "Sofiia M.",
+      "rating": 4,
+      "date": "2026-08-10",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 11
+    },
+    {
+      "id": 28,
+      "courseId": 9,
+      "author": "Mariia P.",
+      "rating": 5,
+      "date": "2026-06-24",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 13
+    },
+    {
+      "id": 29,
+      "courseId": 9,
+      "author": "Iryna L.",
+      "rating": 4,
+      "date": "2026-11-01",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 6
+    },
+    {
+      "id": 30,
+      "courseId": 9,
+      "author": "Mariia A.",
+      "rating": 4,
+      "date": "2026-10-01",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 12
+    },
+    {
+      "id": 31,
+      "courseId": 10,
+      "author": "Mariia D.",
+      "rating": 5,
+      "date": "2026-11-11",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 36
+    },
+    {
+      "id": 32,
+      "courseId": 10,
+      "author": "Yuliia S.",
+      "rating": 3,
+      "date": "2026-10-28",
+      "text": "Useful basics, but the advanced part felt rushed. Still worth it for the price.",
+      "helpful": 39
+    },
+    {
+      "id": 33,
+      "courseId": 10,
+      "author": "Artem T.",
+      "rating": 5,
+      "date": "2026-08-16",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 19
+    },
+    {
+      "id": 34,
+      "courseId": 11,
+      "author": "Daria M.",
+      "rating": 5,
+      "date": "2026-08-31",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 40
+    },
+    {
+      "id": 35,
+      "courseId": 11,
+      "author": "Mariia A.",
+      "rating": 4,
+      "date": "2026-09-29",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 11
+    },
+    {
+      "id": 36,
+      "courseId": 11,
+      "author": "Artem D.",
+      "rating": 4,
+      "date": "2026-07-04",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 14
+    },
+    {
+      "id": 37,
+      "courseId": 12,
+      "author": "Kateryna K.",
+      "rating": 5,
+      "date": "2026-10-23",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 4
+    },
+    {
+      "id": 38,
+      "courseId": 12,
+      "author": "Daria K.",
+      "rating": 5,
+      "date": "2026-08-12",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 35
+    },
+    {
+      "id": 39,
+      "courseId": 12,
+      "author": "Andrii H.",
+      "rating": 3,
+      "date": "2026-10-15",
+      "text": "Useful basics, but the advanced part felt rushed. Still worth it for the price.",
+      "helpful": 36
+    },
+    {
+      "id": 40,
+      "courseId": 12,
+      "author": "Andrii M.",
+      "rating": 5,
+      "date": "2026-10-12",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 1
+    },
+    {
+      "id": 41,
+      "courseId": 13,
+      "author": "Daria L.",
+      "rating": 4,
+      "date": "2026-10-18",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 21
+    },
+    {
+      "id": 42,
+      "courseId": 13,
+      "author": "Roman M.",
+      "rating": 5,
+      "date": "2026-09-20",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 29
+    },
+    {
+      "id": 43,
+      "courseId": 14,
+      "author": "Nadiia L.",
+      "rating": 4,
+      "date": "2026-11-08",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 6
+    },
+    {
+      "id": 44,
+      "courseId": 14,
+      "author": "Iryna L.",
+      "rating": 5,
+      "date": "2026-10-23",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 18
+    },
+    {
+      "id": 45,
+      "courseId": 14,
+      "author": "Denys K.",
+      "rating": 5,
+      "date": "2026-07-18",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 30
+    },
+    {
+      "id": 46,
+      "courseId": 15,
+      "author": "Yuliia B.",
+      "rating": 5,
+      "date": "2026-11-08",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 5
+    },
+    {
+      "id": 47,
+      "courseId": 15,
+      "author": "Kateryna K.",
+      "rating": 4,
+      "date": "2026-06-15",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 39
+    },
+    {
+      "id": 48,
+      "courseId": 15,
+      "author": "Denys M.",
+      "rating": 5,
+      "date": "2026-07-08",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 5
+    },
+    {
+      "id": 49,
+      "courseId": 15,
+      "author": "Anna D.",
+      "rating": 4,
+      "date": "2026-08-22",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 34
+    },
+    {
+      "id": 50,
+      "courseId": 16,
+      "author": "Kateryna P.",
+      "rating": 5,
+      "date": "2026-06-28",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 38
+    },
+    {
+      "id": 51,
+      "courseId": 16,
+      "author": "Iryna L.",
+      "rating": 5,
+      "date": "2026-09-30",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 20
+    },
+    {
+      "id": 52,
+      "courseId": 16,
+      "author": "Anna S.",
+      "rating": 4,
+      "date": "2026-08-25",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 4
+    },
+    {
+      "id": 53,
+      "courseId": 17,
+      "author": "Sofiia C.",
+      "rating": 5,
+      "date": "2026-11-17",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 31
+    },
+    {
+      "id": 54,
+      "courseId": 17,
+      "author": "Artem K.",
+      "rating": 5,
+      "date": "2026-10-30",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 31
+    },
+    {
+      "id": 55,
+      "courseId": 17,
+      "author": "Kateryna A.",
+      "rating": 4,
+      "date": "2026-10-19",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 30
+    },
+    {
+      "id": 56,
+      "courseId": 18,
+      "author": "Oleh A.",
+      "rating": 4,
+      "date": "2026-09-23",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 12
+    },
+    {
+      "id": 57,
+      "courseId": 18,
+      "author": "Vlad A.",
+      "rating": 5,
+      "date": "2026-07-20",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 33
+    },
+    {
+      "id": 58,
+      "courseId": 18,
+      "author": "Oleh H.",
+      "rating": 4,
+      "date": "2026-06-17",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 30
+    },
+    {
+      "id": 59,
+      "courseId": 19,
+      "author": "Andrii T.",
+      "rating": 5,
+      "date": "2026-07-14",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 20
+    },
+    {
+      "id": 60,
+      "courseId": 19,
+      "author": "Vlad C.",
+      "rating": 3,
+      "date": "2026-07-21",
+      "text": "Useful basics, but the advanced part felt rushed. Still worth it for the price.",
+      "helpful": 15
+    },
+    {
+      "id": 61,
+      "courseId": 20,
+      "author": "Daria D.",
+      "rating": 5,
+      "date": "2026-07-11",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 39
+    },
+    {
+      "id": 62,
+      "courseId": 20,
+      "author": "Yuliia H.",
+      "rating": 4,
+      "date": "2026-11-03",
+      "text": "Clear explanations and nice exercises. The quizzes help to remember the material.",
+      "helpful": 32
+    },
+    {
+      "id": 63,
+      "courseId": 20,
+      "author": "Yuliia A.",
+      "rating": 5,
+      "date": "2026-08-11",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 22
+    },
+    {
+      "id": 64,
+      "courseId": 20,
+      "author": "Andrii O.",
+      "rating": 5,
+      "date": "2026-09-02",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 28
+    },
+    {
+      "id": 65,
+      "courseId": 21,
+      "author": "Nadiia C.",
+      "rating": 4,
+      "date": "2026-10-17",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 16
+    },
+    {
+      "id": 66,
+      "courseId": 21,
+      "author": "Taras A.",
+      "rating": 5,
+      "date": "2026-09-14",
+      "text": "Best course on this topic I have taken. The final project went straight into my portfolio.",
+      "helpful": 24
+    },
+    {
+      "id": 67,
+      "courseId": 21,
+      "author": "Iryna S.",
+      "rating": 4,
+      "date": "2026-09-16",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 16
+    },
+    {
+      "id": 68,
+      "courseId": 22,
+      "author": "Roman O.",
+      "rating": 4,
+      "date": "2026-07-13",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 29
+    },
+    {
+      "id": 69,
+      "courseId": 22,
+      "author": "Artem C.",
+      "rating": 4,
+      "date": "2026-09-23",
+      "text": "Lots of practice and no fluff. I would like a bit more about testing, but overall excellent value.",
+      "helpful": 16
+    },
+    {
+      "id": 70,
+      "courseId": 22,
+      "author": "Roman P.",
+      "rating": 5,
+      "date": "2026-09-26",
+      "text": "Very practical course. Projects are close to real tasks at work, and the explanations are clear.",
+      "helpful": 29
+    },
+    {
+      "id": 71,
+      "courseId": 23,
+      "author": "Oleh B.",
+      "rating": 4,
+      "date": "2026-10-20",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 21
+    },
+    {
+      "id": 72,
+      "courseId": 23,
+      "author": "Anna B.",
+      "rating": 5,
+      "date": "2026-09-06",
+      "text": "The mentor feedback on my final project was detailed and really helped me improve.",
+      "helpful": 37
+    },
+    {
+      "id": 73,
+      "courseId": 23,
+      "author": "Iryna A.",
+      "rating": 3,
+      "date": "2026-07-01",
+      "text": "Useful basics, but the advanced part felt rushed. Still worth it for the price.",
+      "helpful": 24
+    },
+    {
+      "id": 74,
+      "courseId": 24,
+      "author": "Anna B.",
+      "rating": 5,
+      "date": "2026-07-02",
+      "text": "I started with zero experience and now I can build things on my own. Highly recommended.",
+      "helpful": 24
+    },
+    {
+      "id": 75,
+      "courseId": 24,
+      "author": "Daria B.",
+      "rating": 4,
+      "date": "2026-09-09",
+      "text": "Good structure and pace. Some videos could be shorter, but the content is solid.",
+      "helpful": 19
     }
   ],
+  "t5_enrollments": [],
   "t6_articles": [
     {
       "id": 1,
